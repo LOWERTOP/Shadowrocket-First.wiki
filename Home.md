@@ -53,7 +53,7 @@
 ### [Talkatone](https://raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/main/Talkatone.sgmodule)
 
 > 本模块包含去广告规则，能够去除软件内的第三方广告。除模块外还提供 [去广告规则集](https://raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/main/TalkatoneAntiAds.list) 以及 [全局代理规则集](https://raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/main/TalkatoneProxy.list) <br>
-> 近期 Talkatone 针对使用者 IP 的审查趋于严格，它使用了 `relay-sjc-*.tktn.be` 这个地址对节点进行判断，但现阶段暂时尚未找到绕过相关检测的方法，也就是即使使用本模块，相关服务在部分节点上的表现可能仍然受限，用户可在 **[编辑参数](https://github.com/LOWERTOP/Shadowrocket?tab=readme-ov-file#%E7%BC%96%E8%BE%91%E5%8F%82%E6%95%B0)** 内尝试不同的代理节点或分组，或使用规则集进行处理
+> 近期 Talkatone 针对使用者 IP 的审查趋于严格，它使用了 `*-sjc-*.tktn.be` 这个地址对节点进行判断，但现阶段暂时尚未找到绕过相关检测的方法，也就是即使使用本模块，相关服务在部分节点上的表现可能仍然受限，用户可在 **[编辑参数](https://github.com/LOWERTOP/Shadowrocket?tab=readme-ov-file#%E7%BC%96%E8%BE%91%E5%8F%82%E6%95%B0)** 内尝试不同的代理节点或分组，或使用规则集进行处理
 > 
 > [![安装模块 Talkatone](https://img.shields.io/static/v1?label=安装模块&message=Talkatone&color=grey&logo=educative&logoColor=white&labelColor=blue&messageColor=white)](https://lowertop.github.io/Shadowrocket-First/redirect.html?url=shadowrocket://install?module=https://raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/main/Talkatone.sgmodule "一键安装本模块")
 > [![规则文件 去广告规则](https://img.shields.io/static/v1?label=规则文件&message=去广告规则&color=grey&logo=todoist&logoColor=white&labelColor=%2325A162&messageColor=white)](https://raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/TalkatoneAntiAds.list "点击访问规则集")
@@ -335,7 +335,7 @@
 > 
 > * __一键安装：__ 选择所需配色，点击 **一键安装**，允许跳转后点击 **使用** 即可
 > * __复制安装：__ 复制所需 `shadowrocket://color?*` 配色代码，在 **配置** 页点击 `✚` 号，粘贴并应用
-> * __快捷指令：__ [点击安装快捷指令](https://www.icloud.com/shortcuts/e83b19c736f545c9bb6cced5a5beca48)，运行该 **快捷指令** 并选择配色安装
+> * __快捷指令：__ [点击安装快捷指令](https://www.icloud.com/shortcuts/aaad85de6af14eb8ac37e61d51a102c3)，运行该 **快捷指令** 并选择配色安装
 > * __恢复默认：__ APP - 设置 - 颜色 - 重设颜色
 
 ------
